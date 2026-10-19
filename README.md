@@ -67,23 +67,29 @@ Currently Exploring:
 
 # 🚀 Featured Projects
 
-## 🖤 Osborne — AI-Powered Fashion E-Commerce
+## 🖤 Osborne — AI-Powered Luxury Streetwear Commerce
 
-> A modern fashion commerce platform focused on **premium UX, scalable architecture, and intelligent shopping experiences**.
+> An enterprise-oriented, headless fashion commerce platform combining a server-first storefront, secure transactional workflows, editorial publishing, and grounded AI shopping assistance.
 
-### Highlights
+**Explore:** [Live Storefront](https://osborne.vercel.app/) · [GitHub Repository](https://github.com/mddawoodrahman/osborne) · [Live API & OpenAPI Docs](https://osborne-backend.onrender.com/api/v1/docs)
 
-* 🛍️ Premium fashion e-commerce experience
-* 🎨 Modern streetwear-focused storefront
-* 🤖 AI-powered product intelligence
-* 🔐 Authentication and role-based access
-* 💳 Payment integration
-* 📦 Order and inventory management
-* 🧠 AI-ready product architecture
-* ⚡ Modern full-stack architecture
-* ☁️ Cloud deployment infrastructure
+### Key Features
 
-**Tech:** `Next.js` `React` `TypeScript` `Tailwind CSS` `Django` `PostgreSQL` `AI/LLMs` `Docker`
+* ⚡ **Server-first storefront:** Next.js 16 App Router, React 19, TypeScript, responsive catalog and product dossiers, interactive cart, authentication, search, and customer notifications.
+* 🛒 **Commerce-safe checkout:** Backend-authoritative pricing, discounts, and stock validation; PostgreSQL row-level inventory locking to reduce overselling; Stripe-hosted checkout and signed webhook reconciliation.
+* 🔁 **Reliable order workflows:** Transactional outbox event relay, asynchronous Celery jobs, order notifications, and fulfillment milestones.
+* ✍️ **Headless editorial CMS:** Wagtail-powered homepages, lookbooks, announcements, and policy content, with on-demand storefront cache revalidation and draft preview.
+* 🤖 **AI Menswear Concierge:** Product-grounded recommendations using pgvector semantic retrieval and RAG, with multiple LLM provider fallbacks.
+* 🛡️ **AI customer-data safeguards:** Ownership checks on customer-scoped AI tools to protect order and cart data.
+* 🧠 **Admin AI Copilot:** Operational assistant with 42 documented admin tools, dry-run verification, and two-step action confirmation.
+* 🔎 **Smart catalog search:** Meilisearch typo-tolerant and faceted search with a PostgreSQL fallback.
+* 📈 **Operations & observability:** Tiered liveness/readiness/dependency health probes, metrics endpoints, cache and search maintenance commands, and Redis-backed rate limiting.
+* 🔐 **Security & infrastructure:** Clerk RS256 JWT validation, security headers, isolated Docker network planes, Redis caching, and Cloudflare R2 object storage.
+* 📱 **Responsive luxury UX:** Dark streetwear visual system, mobile-friendly navigation, multi-angle product imagery, garment specifications, and variant/stock selection.
+
+**Tech Stack:** `Next.js 16` `React 19` `TypeScript` `Tailwind CSS v4` `Django 5.1` `Django Ninja` `Wagtail 6.3.3` `PostgreSQL 16` `pgvector` `Redis` `Celery` `Meilisearch` `Clerk` `Stripe` `Resend` `Cloudflare R2` `Docker` `Vercel` `Render`
+
+**Current Engineering Focus:** Carrier webhook integrations for delivery tracking, faceted-search performance tuning, and expansion of the editorial lookbook archive.
 
 ---
 
