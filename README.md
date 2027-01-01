@@ -481,21 +481,6 @@ My primary interest is designing AI systems that combine language models, extern
   <img width="70%" src="https://streak-stats.demolab.com?user=mddawoodrahman&theme=github-dark-blue&hide_border=true&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE" alt="GitHub contribution streak">
 </p>
 
----
-
-## 🎯 Engineering Goals — 2027
-
-- [ ] Build and deploy production AI applications.
-- [ ] Develop advanced RAG and agentic AI systems.
-- [ ] Implement automated LLM evaluation pipelines.
-- [ ] Improve AI observability and inference efficiency.
-- [ ] Expand Zeus with measurable prompt quality improvements.
-- [ ] Develop OBSYRION into an evidence-backed financial research platform.
-- [ ] Grow VARKENZA through real-world business solutions.
-- [ ] Contribute to open-source AI engineering projects.
-- [ ] Become job-ready for Forward-Deployed AI Engineering roles.
-
----
 
 ## 💡 Engineering Philosophy
 
