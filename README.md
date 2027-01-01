@@ -1,9 +1,10 @@
-<h1 align="center">Hi, I'm Md Dawood Rahman 👋</h1>
-
-<h3 align="center">AI Engineer</h3>
+<p align="center">
+  <img width="100%" src="./profile-art/dawood.png"
+       alt="Md Dawood Rahman - AI Engineer">
+</p>
 
 <p align="center">
-  <strong>MCA Candidate at IIT Patna</strong> · India 🇮🇳
+  <strong>MCA Candidate at IIT Patna</strong> · India
 </p>
 
 <p align="center">
