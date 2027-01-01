@@ -315,42 +315,6 @@ This is what interests me about **Forward-Deployed AI Engineering**. An AI syste
 
 I want to work directly with businesses to identify these problems, evaluate solutions, and measure how much manual effort remains after deployment.
 
----
-
-## 🛠️ Additional Projects
-
-### 🏋️ Wixon Gym — AI Fitness SaaS
-
-A fitness management platform combining membership administration with AI-powered workout and nutrition assistance.
-
-- AI workout and nutrition assistance
-- Membership and user management
-- Class scheduling and bookings
-- PayPal payment integration
-- Role-based dashboards
-
-**[Live Demo](https://wixongym.vercel.app/)** · **[Source Code](https://github.com/mddawoodrahman/wixongym)**
-
-`React` `TypeScript` `PostgreSQL` `OpenAI` `PayPal`
-
----
-
-### ☁️ Medusa — Cloud Storage Platform
-
-A cloud storage and file-sharing platform designed around authorization, controlled access, and efficient file management.
-
-- Secure file uploads and sharing
-- Short-lived access credentials
-- Global file search
-- Redis-based caching
-- Storage and activity dashboard
-- **40% reduction in database reads** through caching
-
-**[Live Demo](https://welovemedusa.vercel.app/)** · **[Source Code](https://github.com/mddawoodrahman/medusa)**
-
-`Next.js` `React` `TypeScript` `Appwrite` `Redis` `Clerk`
-
----
 
 ## 🧠 AI Engineering
 
